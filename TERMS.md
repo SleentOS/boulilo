@@ -51,4 +51,4 @@ this page with a new date.
 
 ## 8. Contact
 
-Questions: CONTACT_EMAIL
+Questions: codewithuse@gmail.com
