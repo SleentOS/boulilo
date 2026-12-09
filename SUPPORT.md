@@ -1,6 +1,6 @@
 # Boulilo – Support
 
-Need help with Boulilo? Write to us: CONTACT_EMAIL
+Need help with Boulilo? Write to us: codewithuse@gmail.com
 
 Please tell us your device model, your system version (Android or iOS) and
 the game version shown in the store. We usually answer within a few days.
@@ -40,5 +40,5 @@ next launches are faster.
 
 ## Legal
 
-- Privacy Policy: PRIVACY_URL
-- Terms of Use: TERMS_URL
+- Privacy Policy: https://raw.githubusercontent.com/SleentOS/boulilo/refs/heads/main/PRIVACY.md
+- Terms of Use: https://raw.githubusercontent.com/SleentOS/boulilo/refs/heads/main/TERMS.md
