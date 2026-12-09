@@ -24,13 +24,13 @@ coins). In-app purchases: "No ads" and coin packs.
 
 ## Download
 
-- Google Play: GOOGLE_PLAY_URL
-- App Store: APP_STORE_URL
+- Google Play:  https://play.google.com/store/apps/details?id=boulilo.games.sleento.com
+- App Store: https://apps.apple.com/us/app/boulilo/id6844382686
 
 ## Links
 
-- Support: SUPPORT_URL
-- Privacy Policy: PRIVACY_URL
-- Terms of Use: TERMS_URL
+- Support: https://raw.githubusercontent.com/SleentOS/boulilo/refs/heads/main/SUPPORT.md
+- Privacy Policy: https://raw.githubusercontent.com/SleentOS/boulilo/refs/heads/main/PRIVACY.md
+- Terms of Use: https://raw.githubusercontent.com/SleentOS/boulilo/refs/heads/main/TERMS.md
 
 © 2026 Sleento. All rights reserved.
